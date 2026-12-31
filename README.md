@@ -10,11 +10,11 @@ Software Engineering student passionate about technology, problem-solving, and b
 
 ## ✨ Latest commits
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [v0.1.0](https://github.com/fernanshay/release/releases/tag/v0.1.0) in [fernanshay/release](https://github.com/fernanshay/release)<br>
-2. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
-3. ⬆️ Pushed undefined commit(s) to [fernanshay/adopty-app](https://github.com/fernanshay/adopty-app)<br>
-4. ✔️ Closed issue [#1](https://github.com/fernanshay/PF_GRUPO04/issues/1) in [fernanshay/PF_GRUPO04](https://github.com/fernanshay/PF_GRUPO04)<br>
-5. ✔️ Closed issue [#1](https://github.com/Shine299/proyecto_tallerweb_winayllaqta/issues/1) in [Shine299/proyecto_tallerweb_winayllaqta](https://github.com/Shine299/proyecto_tallerweb_winayllaqta)<br>
+1. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
+2. ✌️ Released [v0.1.0](https://github.com/fernanshay/release/releases/tag/v0.1.0) in [fernanshay/release](https://github.com/fernanshay/release)<br>
+3. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
+4. ⬆️ Pushed undefined commit(s) to [fernanshay/adopty-app](https://github.com/fernanshay/adopty-app)<br>
+5. ✔️ Closed issue [#1](https://github.com/fernanshay/PF_GRUPO04/issues/1) in [fernanshay/PF_GRUPO04](https://github.com/fernanshay/PF_GRUPO04)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
