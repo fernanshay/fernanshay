@@ -10,11 +10,11 @@ Software Engineering student passionate about technology, problem-solving, and b
 
 ## ✨ Latest commits
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
+1. ⬆️ Pushed undefined commit(s) to [fernanshay/release](https://github.com/fernanshay/release)<br>
 2. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
-3. ✌️ Released [v0.1.0](https://github.com/fernanshay/release/releases/tag/v0.1.0) in [fernanshay/release](https://github.com/fernanshay/release)<br>
-4. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
-5. ⬆️ Pushed undefined commit(s) to [fernanshay/adopty-app](https://github.com/fernanshay/adopty-app)<br>
+3. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
+4. ✌️ Released [v0.1.0](https://github.com/fernanshay/release/releases/tag/v0.1.0) in [fernanshay/release](https://github.com/fernanshay/release)<br>
+5. ⬆️ Pushed undefined commit(s) to [fernanshay/fernanshay](https://github.com/fernanshay/fernanshay)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
